@@ -10,7 +10,7 @@
 **Live site:** **https://jiaye1998.github.io/research-perks-radar/**
 
 <!--STATS-->
-**91 live perks** · ai_compute: 28 · funding: 9 · software: 3 · data: 24 · awards: 8 · events: 19 · updated 2026-12-18
+**91 live perks** · ai_compute: 32 · funding: 8 · software: 3 · data: 24 · awards: 9 · events: 15 · updated 2026-12-19
 <!--/STATS-->
 
 [![Research Perks Radar — the live site](docs/screenshot.png)](https://jiaye1998.github.io/research-perks-radar/)
