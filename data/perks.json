@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T12:59:22.687492+00:00",
-  "count": 96,
+  "generated_at": "2026-12-25T12:52:47.661680+00:00",
+  "count": 95,
   "by_category": {
     "ai_compute": 30,
     "funding": 12,
     "software": 3,
-    "data": 28,
+    "data": 27,
     "awards": 8,
     "events": 15
   },
@@ -24,7 +24,7 @@
       "source": "curated: Google for Education / Research Credits",
       "summary": "Make tomorrow’s research breakthroughs possible today. Accelerate your research with training, free credits, and resources from Google Cloud.",
       "score": 72,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -42,7 +42,7 @@
       "source": "search: postdoc travel grant conference funding ",
       "summary": "# Travel Fund\n## College of the Environment policy for contribution to student/postdoc meeting attendance\nUW Environment supports individual student/postdoc travel, or virtual presentations, at academic meetings.\n\n## Submission process\n\nProposals during the 2026-2027 academic year are reviewed with the following submission deadlines.\n\nTravel and conference attendance should be accomplished within ",
       "score": 70,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -60,7 +60,7 @@
       "source": "curated: OpenAI Researcher Access Program",
       "summary": "",
       "score": 68,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -78,7 +78,7 @@
       "source": "search: open dataset access grant researchers 20",
       "summary": "# Data Science and AI Institute Fall 2026 Call for Proposals\n## Data Science and AI Institute (DSAI) Fall 2026 Call for Proposals Seed Research Grants · Trusted Dataset Awards\n### Overview\nTrusted Dataset Awards ($25,000–$50,000, 12 months) support openly shared datasets, benchmarks, evaluation suites, shared tooling, and research that develops or validates methods for creating, stewarding, and re",
       "score": 68,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -89,14 +89,14 @@
       "provider": "meetings.cshl.edu",
       "amount": null,
       "deadline": "2027-03-04",
-      "days_left": 70,
+      "days_left": 69,
       "status": "open",
       "region_restrictions": null,
       "url": "https://meetings.cshl.edu/",
       "source": "curated: Cold Spring Harbor Laboratory meetings and courses scholarships",
       "summary": "Cold Spring Harbor Meetings and Courses - Long Island, New York. Scientific Conferences and Courses For Research and Education",
       "score": 66,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -114,7 +114,7 @@
       "source": "search: summer school scholarship PhD students 2",
       "summary": "# LIST OF SUMMER 2026 RESEARCH OPPORTUNITIES FOR GRADUATE STUDENTS\n|Program Name|Discipline|Eligibility|Program Duration|Funding|In person or Remote Experience?|Contact Info|Application Due Date|Program Page (Link)|Application (Link)|\n|---|---|---|---|---|---|---|---|---|---|\n|Finlandia Foundation Scholarships|All academic disciplines – Special consideration given to Finnish culture|U.S. Citizen; ",
       "score": 66,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -125,14 +125,14 @@
       "provider": "nsf.gov",
       "amount": null,
       "deadline": "2027-01-11",
-      "days_left": 18,
+      "days_left": 17,
       "status": "open",
       "region_restrictions": null,
       "url": "https://nsf.gov/funding/opportunities/oceanographic-facilities-equipment-support/nsf23-525",
       "source": "rss: NSF Funding Opportunities",
       "summary": "Full Proposal Target Date: January 11, 2027 Program Guidelines: NSF 23-525 Oceanographic facilities and equipment are supported by the Integrative Programs Section (IPS) of the Division of Ocean Sciences (OCE), Directorate for Geosciences (GEO). These awards are made for the procurement, conversion and/or upgrade, enhancement, or annual operation of platforms in the ... More at https://www.nsf.gov",
       "score": 64,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-12",
       "is_new": false
     },
@@ -143,14 +143,14 @@
       "provider": "nsf.gov",
       "amount": null,
       "deadline": "2027-01-11",
-      "days_left": 18,
+      "days_left": 17,
       "status": "open",
       "region_restrictions": null,
       "url": "https://nsf.gov/funding/opportunities/tcup-tribal-colleges-universities-program/nsf21-595",
       "source": "rss: NSF Funding Opportunities",
       "summary": "Full Proposal Deadline Date: January 11, 2027 Small Grants for Research (SGR) Program Guidelines: NSF 21-595 The Tribal Colleges and Universities Program (TCUP) provides awards to federally recognized 1 Tribal Colleges and Universities, Alaska Native-serving institutions, and Native Hawaiian-serving institutions to promote high quality science (including sociology, psychology, anthropology, ... Mo",
       "score": 64,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-12",
       "is_new": false
     },
@@ -161,14 +161,14 @@
       "provider": "nsf.gov",
       "amount": null,
       "deadline": "2027-01-15",
-      "days_left": 22,
+      "days_left": 21,
       "status": "open",
       "region_restrictions": null,
       "url": "https://nsf.gov/funding/opportunities/antarctic-research-not-requiring-us-antarctic-program-field/nsf25-526",
       "source": "rss: NSF Funding Opportunities",
       "summary": "Full Proposal Target Date: January 15, 2027 Program Guidelines: NSF 25-526 Through this solicitation, the Antarctic Sciences Section (ANT) of the Office of Polar Programs (OPP) funds cutting-edge research that: Improves understanding of interactions among the Antarctic region and global systems. Improves understanding of the dynamic linkages ... More at https://www.nsf.gov/funding/opportunities Th",
       "score": 64,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-16",
       "is_new": false
     },
@@ -179,14 +179,14 @@
       "provider": "nsf.gov",
       "amount": null,
       "deadline": "2027-01-15",
-      "days_left": 22,
+      "days_left": 21,
       "status": "open",
       "region_restrictions": null,
       "url": "https://nsf.gov/funding/opportunities/arctic-research-opportunities/nsf23-572",
       "source": "rss: NSF Funding Opportunities",
       "summary": "Full Proposal Target Date: January 15, 2027 Target Dates for Arctic Natural Sciences and Arctic Social Sciences Program Guidelines: NSF 23-572 The National Science Foundation (NSF) invites investigators at U.S. organizations to submit proposals to the Arctic Sciences Section in the Office of Polar Programs (OPP) within the Geosciences Directorate, to conduct research about the Arctic region. The g",
       "score": 64,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-16",
       "is_new": false
     },
@@ -197,14 +197,14 @@
       "provider": "nsf.gov",
       "amount": null,
       "deadline": "2027-01-20",
-      "days_left": 27,
+      "days_left": 26,
       "status": "open",
       "region_restrictions": null,
       "url": "https://nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure/nsf25-531",
       "source": "rss: NSF Funding Opportunities",
       "summary": "Full Proposal Deadline Date: January 20, 2027 Program Guidelines: NSF 25-531 The objective of the Cybersecurity Innovation for Cyberinfrastructure (CICI) program is to advance scientific discovery and innovation by enhancing the security and privacy of cyberinfrastructure. CICI supports efforts to develop, deploy and integrate cybersecurity that will benefit the broader ... More at https://www.nsf",
       "score": 64,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-21",
       "is_new": true
     },
@@ -215,14 +215,14 @@
       "provider": "nsf.gov",
       "amount": null,
       "deadline": "2027-01-20",
-      "days_left": 27,
+      "days_left": 26,
       "status": "open",
       "region_restrictions": null,
       "url": "https://nsf.gov/funding/opportunities/iuse-edu-improving-undergraduate-stem-education-directorate-stem/nsf23-510",
       "source": "rss: NSF Funding Opportunities",
       "summary": "Full Proposal Deadline Date: January 20, 2027 Institutional and Community Transformation (Capacity-Building and Level 1) proposals and Engaged Student Learning (Level 1) proposals Program Guidelines: NSF 23-510 Synopsis of Program: The fields of science, technology, engineering, and mathematics (STEM) hold much promise as sectors of the economy where we can expect to see continuous vigorous growth",
       "score": 64,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-21",
       "is_new": true
     },
@@ -233,14 +233,14 @@
       "provider": "nsf.gov",
       "amount": null,
       "deadline": "2027-01-21",
-      "days_left": 28,
+      "days_left": 27,
       "status": "open",
       "region_restrictions": null,
       "url": "https://nsf.gov/funding/opportunities/training-based-workforce-development-advanced/nsf23-520",
       "source": "rss: NSF Funding Opportunities",
       "summary": "Full Proposal Deadline Date: January 21, 2027 Program Guidelines: NSF 23-520 This program seeks to prepare, nurture, and grow the national scientific research workforce for creating, utilizing, and supporting advanced cyberinfrastructure (CI) to enable and potentially transform fundamental science and engineering (S&E) research and ... More at https://www.nsf.gov/funding/opportunities This is an N",
       "score": 64,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-22",
       "is_new": true
     },
@@ -258,7 +258,7 @@
       "source": "curated-link: Google for Education / Research Credits",
       "summary": "",
       "score": 62,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -276,7 +276,7 @@
       "source": "curated-link: AWS Cloud Credit for Research",
       "summary": "",
       "score": 62,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-09",
       "is_new": false
     },
@@ -294,7 +294,7 @@
       "source": "curated-link: AWS Cloud Credit for Research",
       "summary": "",
       "score": 62,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-08-08",
       "is_new": false
     },
@@ -312,7 +312,7 @@
       "source": "curated: JetBrains Free Educational Licenses",
       "summary": "Access all JetBrains IDEs, plugins, and courses for your studies and future tech career.",
       "score": 62,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -330,7 +330,7 @@
       "source": "curated-link: AWS Open Data registry datasets for researchers",
       "summary": "",
       "score": 62,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-14",
       "is_new": false
     },
@@ -348,7 +348,7 @@
       "source": "search: cloud compute credits research grant pro",
       "summary": "# Grant and Funding Opportunities\n## AWS Cloud Credits for Research Program​\nThe AWS Cloud Credits for Research Program aims to help researchers harness the power of cloud computing. By providing AWS Promotional Credits, this program supports projects that seek innovative uses for cloud technology in research environments. Researchers can apply for credits to cover costs associated with eligible p",
       "score": 62,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-20",
       "is_new": true
     },
@@ -366,7 +366,7 @@
       "source": "curated-link: Google for Education / Research Credits",
       "summary": "",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -384,7 +384,7 @@
       "source": "curated-link: Google for Education / Research Credits",
       "summary": "",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -402,7 +402,7 @@
       "source": "curated-link: Google for Education / Research Credits",
       "summary": "",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -420,7 +420,7 @@
       "source": "curated-link: Google for Education / Research Credits",
       "summary": "",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -438,7 +438,7 @@
       "source": "curated: AWS Cloud Credit for Research",
       "summary": "The AWS Cloud Credit for Research program provides AWS Promotional Credit to researchers that are using technology to accelerate innovation.",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -456,7 +456,7 @@
       "source": "curated-link: AWS Cloud Credit for Research",
       "summary": "",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -474,7 +474,7 @@
       "source": "curated: Microsoft Azure for Researchers",
       "summary": "Learn how college institutions can reimagine the campus experience with Microsoft Education’s higher education solutions. Empower your students with Microsoft 365’s suite of product, including AI tools like Microsoft Copilot.",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -492,7 +492,7 @@
       "source": "curated: GitHub Education / Student & Researcher",
       "summary": "",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -510,7 +510,7 @@
       "source": "curated: Overleaf for Education",
       "summary": "Overleaf is an online LaTeX editor for universities and institutions that enables your students and staff to collaborate on research in real time.",
       "score": 58,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -528,7 +528,7 @@
       "source": "search: open dataset access program for research",
       "summary": "While searching for SARS-CoV-2 sequences, have you longed for a COVID-focused SRA dataset? Great news — now there is one! We are happy to announce the addition of COVID-focused datasets (including source and normalized SRA file formats) to the AWS Public Dataset Program. These data can now be explored at the Registry of Open Data on AWS. [...] Rapid and reliable access to COVID-19 data is paramoun",
       "score": 56,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-18",
       "is_new": true
     },
@@ -546,7 +546,7 @@
       "source": "search: research data repository access program ",
       "summary": "Coming public access rules for federal research and data\n\nStarting in January 2026, authors with federally sponsored projects will need to publicly share their research publications and supporting data immediately and without embargo. Authors must deposit the accepted manuscript version of an article in a repository managed by the agency or their institution. Alternatively, authors may deposit the",
       "score": 56,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -564,7 +564,7 @@
       "source": "search: research data repository access program ",
       "summary": "# SPOTLIGHT: GITHUB REPOSITORY VS. RESEARCH DATA REPOSITORY\n## GitHub Repository Research Data Repository\n|Typical content|Source code, scripts, documentation, project files and small datasets|Final research data, software releases, publications, supplementary materials|\n|---|---|---|\n|Access and sharing|Open by default, but controlled by user or organization of the repository|Often open and made ",
       "score": 56,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-20",
       "is_new": true
     },
@@ -582,7 +582,7 @@
       "source": "search: open dataset access program for research",
       "summary": "Charlottesville, VA – The first sample dataset from the Global Flourishing Study (GFS) initiative is now available to researchers, with the project’s initial full dataset scheduled for release in the coming months through the Center for Open Science (COS). [...] The GFS, a partnership among Gallup, COS, and researchers at Baylor University and Harvard University, is a $43.4 million, five-year stud",
       "score": 55,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-22",
       "is_new": true
     },
@@ -600,7 +600,7 @@
       "source": "search: open dataset access program for research",
       "summary": "To address these barriers, the ABS and the Australian Research Data Commons (ARDC) have launched the Open Science at the ABS project through a new co-investment partnership. Running from October 2026 to June 2028, the project expands equitable access to the ABS DataLab, builds researcher capability, enhances the software platform, and creates open resources that make integrated data research more ",
       "score": 52,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -618,7 +618,7 @@
       "source": "search: seed funding early career researcher gra",
       "summary": "# Doherty Collaborative Seed Grant Scheme 2026\n## Purpose:\nCompetitive proposals will be those that demonstrate excellence and include an early career researcher. Projects are required to involve researchers from more than one Doherty department i.e. inter-departmental collaboration. When expertise is required outside the Doherty, additional key external partners are acceptable. Projects can range",
       "score": 52,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-18",
       "is_new": true
     },
@@ -636,7 +636,7 @@
       "source": "search: research data repository access program ",
       "summary": "# Research data update: Autumn 2026\n## PURE: making data and code more visible\nWith the launch of the University’s PURE research information system in the new year researchers will be able – and expected – to register their datasets and software code with the University. This means you can include dataset records on your public profile and give greater visibility to these valuable products of your",
       "score": 52,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-21",
       "is_new": true
     },
@@ -654,7 +654,7 @@
       "source": "search: research data repository access program ",
       "summary": "# Eligibility\nThe following parties may request data from the Annual Mobility Assessment Repository.\n- Academic researchers\n- Government agencies\n- Nonprofit organizations\n- Healthcare institutions\n- Private industry (with appropriate review)\nUpdated on 2026-6-5\n\n# Criteria for Approval\n\nThe Annual Mobility Assessment Repository Board will review all requests for data access. The application will ",
       "score": 52,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -672,7 +672,7 @@
       "source": "search: research data repository access program ",
       "summary": "# RDMWG 2026 in Review\n## Helping researchers navigate new federal requirements\nThe group briefed members on the changes and published a related blog post: Agency Changes to Data Management and Sharing Plan Requirements. The Outreach and Training subgroup also organized Let’s Write a DMS Plan sessions, including NIH- and NSF-specific versions. Participants’ feedback suggest that the new NIH plan f",
       "score": 52,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-22",
       "is_new": true
     },
@@ -690,7 +690,7 @@
       "source": "search: summer school scholarship PhD students 2",
       "summary": "# Wheelhouse Banner\nWelcome to the Wheelhouse Summer Scholars page. The Summer Scholars program is a funding and presentation opportunity for doctoral candidates (PhD and EdD) conducting equity-focused research on community colleges. For 2026 and 2027, the program is also open to doctoral candidates conducting community college-related research who are affiliated with Principal Investigators (PIs)",
       "score": 52,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-24",
       "is_new": true
     },
@@ -708,7 +708,7 @@
       "source": "search: seed funding early career researcher gra",
       "summary": "# Faculty of Education and Health Sciences: Seed Fund for Emerging and Early Career Researchers\\ 2026\n## EHS seed funding application form 2026\nThe EHS Research Committee is delighted to announce a seed funding competition aimed at supporting emerging and early-career researchers who are looking to develop new research projects, to ‘pump-prime’ original projects to facilitate application for exter",
       "score": 46,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-16",
       "is_new": false
     },
@@ -726,7 +726,7 @@
       "source": "search: free AI API credits for academic researc",
       "summary": "# The 2026 Founder’s Guide to Free AI/API Credits\n## 2. The biggest startup credit programs\n| Program | Credit / benefit | Who should apply |\n|---|---|---|\n| OpenAI Researcher Access Program | Researchers can apply for up to $1,000 API credits, valid for 12 months. | Academic/independent researchers doing responsible AI work. (OpenAI) |\n| Claude for Startups | Anthropic’s program offers API credit",
       "score": 44,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-12",
       "is_new": false
     },
@@ -744,7 +744,7 @@
       "source": "search: free AI API credits for academic researc",
       "summary": "# OpenAI Researcher Access Program — Up to $1,000 API Credits\n## Social proof\n> Free AI Credits (December 2026): Claude, OpenAI, Gemini, More\n> \n> “OpenAI Researcher Access Program: Up to $1,000 API credit, valid 12 months. Early-stage researchers in API-supported countries on responsible AI or AI risk. Reviews in March, June, September, December.”",
       "score": 44,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-24",
       "is_new": true
     },
@@ -762,7 +762,7 @@
       "source": "search: cloud compute credits research grant pro",
       "summary": "# Google Cloud Research Credits Program for Academic AI Researchers\n## About This Grant\nThe Google Cloud Research Credits Program provides free cloud computing credits to academic researchers for AI and other research. Faculty and postdoctoral researchers are eligible for one award of up to $5,000 USD, while PhD students may apply once a year for credits of up to $1,000 USD. [...] Credits can be u",
       "score": 44,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -780,7 +780,7 @@
       "source": "curated-link: AWS Open Data registry datasets for researchers",
       "summary": "",
       "score": 40,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -798,7 +798,7 @@
       "source": "curated-link: AWS Open Data registry datasets for researchers",
       "summary": "",
       "score": 40,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -814,9 +814,9 @@
       "region_restrictions": null,
       "url": "https://getaiperks.com/en/ai/anthropic-research-credit-program",
       "source": "search: free AI API credits for academic researc",
-      "summary": "AI Perks Cards\n\n## Anthropic Research Credit Programs in 2026\n\nAnthropic runs several research-focused credit programs that grant free Claude API access to academics, AI safety researchers, scientists, and qualifying nonprofits in 2026. Credit grants range from $500 for individual student projects to $25,000+ for institutional research collaborations. [...] \n# What Research Credits Cover\n- Claude ",
+      "summary": "AI Perks Cards\n\n## Anthropic Research Credit Programs in 2026\n\nAnthropic runs several research-focused credit programs that grant free Claude API access to academics, AI safety researchers, scientists, and qualifying nonprofits in 2026. Credit grants range from $500 for individual student projects to $25,000+ for institutional research collaborations. [...] These programs are not loudly advertised",
       "score": 40,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -834,7 +834,7 @@
       "source": "search: free AI API credits for academic researc",
       "summary": "# Free AI for Researchers in 2026: 4 Programs, 4 Different Gates\n## The four, and what each one actually hands you\nProgramWho gets inWhat you getCard?\n\nChatGPT for Academic Researchers\n\nOpenAI\n\nResearch faculty and postdocs at listed institutions, with a recent paper12 months, 5 seats, ChatGPT Pro-level rate limits, business data protections Yes, at $0 — does not renew \n\nGemini for Research Facult",
       "score": 40,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -852,7 +852,7 @@
       "source": "search: cloud compute credits research grant pro",
       "summary": "# AWS Cloud Credit for Research Program for Academic AI and Machine Learning Projects\n## Quick Facts\nEligibility\n\nFaculty, staff, and students at academic and research institutions.\n\n## About This Grant\n\nThe AWS Cloud Credit for Research program provides AWS cloud and GPU compute credits to academic researchers running AI, machine learning, and data-intensive projects. Faculty and staff awards are",
       "score": 40,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -870,7 +870,7 @@
       "source": "search: cloud compute credits research grant pro",
       "summary": "# AWS Cloud Credit for Research (Public Sector Cloud Credit for Research Program)\nAWS provides cloud credits to support researchers building publicly available science-as-a-service applications/tools, conducting proof-of-concept or benchmark tests for moving research workloads or open data sets to AWS, and training communities on cloud use via workshops or tutorials. Offered by Amazon Web Services",
       "score": 40,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-18",
       "is_new": true
     },
@@ -888,7 +888,7 @@
       "source": "search: cloud compute credits research grant pro",
       "summary": "# Lambda Research Grant Program for AI Researchers (GPU Cloud Compute Credits)\n## Quick Facts\nAgency\n\nLambda\n\nFunding\n\nSelected researchers receive up to $5,000 in Lambda Cloud GPU credits, plus mentoring; Lambda expects to sponsor hundreds of researchers.\n\nDeadline\n\nCheck Source\n\nStatus\n\nActive\n\nEligibility\n\nAI/ML researchers, including academic and independent researchers, who need GPU compute f",
       "score": 40,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-18",
       "is_new": true
     },
@@ -906,8 +906,44 @@
       "source": "search: cloud compute credits research grant pro",
       "summary": "# Lambda Research Grant: Up to $5,000 in GPU Cloud Credits for AI Researchers\nUp to $5,000 in Lambda cloud credits\n\nLambda offers qualifying AI researchers up to $5,000 in cloud credits to develop and showcase their work on Lambda Instances. Select research may be featured on Lambda's website. The grant launched in December 2024 with rolling applications. It is a research grant, not a startup prog",
       "score": 40,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-21",
+      "is_new": true
+    },
+    {
+      "id": "9c257b16a2ae",
+      "title": "How to Choose a Research Data Repository in 2026",
+      "category": "data",
+      "provider": "alfredscholar.com",
+      "amount": "$120",
+      "deadline": null,
+      "days_left": null,
+      "status": "unknown",
+      "region_restrictions": null,
+      "url": "https://alfredscholar.com/blog/how-to-choose-a-research-data-repository-a-guide-for-2026",
+      "source": "search: research data repository access program ",
+      "summary": "# The Three Main Types of Research Data Repositories\n## 3. Generalist Repositories\n- Who it’s for: Any researcher, in any field.\n- Why use it: They are open to everyone, typically free for basic use, and provide all the essential features needed to meet data sharing mandates.\n- What to check: These are your go-to when you have no other requirements. The most popular choices include Zenodo, Figshar",
+      "score": 40,
+      "date_found": "2026-12-25",
+      "first_seen": "2026-12-22",
+      "is_new": true
+    },
+    {
+      "id": "f48cb448f47a",
+      "title": "Top 16 Travel Grants for Attending International Conferences in 2026",
+      "category": "events",
+      "provider": "wemakescholars.com",
+      "amount": "$2,500,",
+      "deadline": null,
+      "days_left": null,
+      "status": "unknown",
+      "region_restrictions": null,
+      "url": "https://wemakescholars.com/blog/international-conference-travel-grants",
+      "source": "search: conference travel grant application rese",
+      "summary": "# 16 Best Travel Grants for International Conferences in 2026\n## Top 16 Travel Grants for the International Conference for Indian Students 2026\n### 1. SJEF Travel Grant 2026\n- The eligible applicants for this grant are research scholars, post-doctoral fellows (PDFs), and young scientists or faculty members under the age of 35 in the field of Metallurgical and Materials Engineering.\n- Additionally,",
+      "score": 40,
+      "date_found": "2026-12-25",
+      "first_seen": "2026-12-25",
       "is_new": true
     },
     {
@@ -924,7 +960,7 @@
       "source": "search: free AI API credits for academic researc",
       "summary": "# Anthropic AI for Science Program Providing Free Claude API Credits to Academic and Nonprofit Researchers\n## Quick Facts\nThe 20,000 figure recorded here is the one on Anthropic's own support page. Credits are restricted to API usage and cannot be spent on the Claude web application, on salaries, or on anything else. Separately from the credit programme, Anthropic opened 10,000 free and discounted",
       "score": 38,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-14",
       "is_new": false
     },
@@ -942,7 +978,7 @@
       "source": "search: summer school scholarship PhD students 2",
       "summary": "# 2. Association for Comparative Economic Studies Summer School\nThe 2026 edition will be held in Kathmandu, Nepal. It runs for a few days but is intensive. You work closely with faculty from institutions like Yale, Stanford, and LSE. Participants present research ideas and get feedback. This makes it useful if you plan to pursue a PhD later.\n\nThe program is free to attend. Accommodation and at lea",
       "score": 38,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-11-29",
       "is_new": false
     },
@@ -960,7 +996,7 @@
       "source": "curated-link: OpenAI Researcher Access Program",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-11-21",
       "is_new": false
     },
@@ -978,7 +1014,7 @@
       "source": "curated-link: OpenAI Researcher Access Program",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-11-21",
       "is_new": false
     },
@@ -996,7 +1032,7 @@
       "source": "curated-link: Google for Education / Research Credits",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -1014,7 +1050,7 @@
       "source": "curated-link: Google for Education / Research Credits",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -1032,7 +1068,7 @@
       "source": "curated-link: AWS Cloud Credit for Research",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -1050,7 +1086,7 @@
       "source": "curated: Schmidt Science Fellowship for early career researchers",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -1068,7 +1104,7 @@
       "source": "curated: L'Oreal-UNESCO For Women in Science Fellowship awards",
       "summary": "Welcome to L'Oréal and UNESCO For Women In Science. A space to recognize, support and amplify the women shaping the future of science.",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -1086,7 +1122,7 @@
       "source": "curated-link: L'Oreal-UNESCO For Women in Science Fellowship awards",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-18",
       "is_new": true
     },
@@ -1104,7 +1140,7 @@
       "source": "curated-link: L'Oreal-UNESCO For Women in Science Fellowship awards",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-18",
       "is_new": true
     },
@@ -1122,7 +1158,7 @@
       "source": "curated: AWS Open Data registry datasets for researchers",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -1140,7 +1176,7 @@
       "source": "curated-link: AWS Open Data registry datasets for researchers",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-07-29",
       "is_new": false
     },
@@ -1158,7 +1194,7 @@
       "source": "curated-link: AWS Open Data registry datasets for researchers",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -1176,7 +1212,7 @@
       "source": "curated-link: AWS Open Data registry datasets for researchers",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-07-29",
       "is_new": false
     },
@@ -1194,7 +1230,7 @@
       "source": "curated-link: AWS Open Data registry datasets for researchers",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-16",
       "is_new": false
     },
@@ -1212,7 +1248,7 @@
       "source": "curated: Machine Learning Summer School travel grants and scholarships",
       "summary": "",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-05-29",
       "is_new": false
     },
@@ -1230,7 +1266,7 @@
       "source": "search: postdoc travel grant conference funding ",
       "summary": "# Conference Travel Grants\n## Official Opportunity Details\ncandidates and postdoc researchers traveling to professional conferences to present papers on their research. Reimbursement of up to $500 for the conference trip Network with potential collaborators, sponsors, and employers Share your conference experiences with fellow graduate students You must be a College of Engineering graduate student",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -1248,7 +1284,7 @@
       "source": "search: summer school scholarship PhD students 2",
       "summary": "# Estonian Scholarship Programme\n## Estonia 2026 Summer School Scholarship for BA, MA, and PhD Students Education and Youth Board\nFunding\n\nFunded short-term summer school support under the Estonian Scholarship Programme. Covers course fees up to €700 for one course per applicant and accommodation support up to €25 per night for a maximum of four weeks. Funding is transferred to the host university",
       "score": 36,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-13",
       "is_new": false
     },
@@ -1266,7 +1302,7 @@
       "source": "search: free AI API credits for academic researc",
       "summary": "# Which Providers Offer Free AI Credits for Researchers?\n| Provider | What the credit covers | Typical grant shape | Strongest for |\n|---|---|---|---|\n| Anthropic (Claude) | Claude API tokens | Modest for individual projects, four to five figures for funded work | Long-context document analysis, safety and interpretability research |\n| OpenAI | GPT model API usage | Fixed grants, commonly in the l",
       "score": 34,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-11-20",
       "is_new": false
     },
@@ -1284,7 +1320,7 @@
       "source": "search: postdoc travel grant conference funding ",
       "summary": "# Table: Sample Funding Options and Key Details (2026)\n| Grant Type | Typical Coverage | Who Qualifies | Deadline Window | Required Documents | Region/Origin | Typical Decision Time | Notes |\n|---|---|---|---|---|---|---|---|\n| Conference Travel Stipends | EUR 200–EUR 1,500 | Graduate students & postdocs | Varies; rolling in some programs | Abstract, budget, invitation letter | Global | 2–6 weeks ",
       "score": 34,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -1302,7 +1338,7 @@
       "source": "search: postdoc travel grant conference funding ",
       "summary": "# New Carlsberg Foundation postdoc and PhD funding 2026\nAccording to the foundation’s call, only museums, kunsthallen, and exhibition venues may apply for funding for PhD fellowships, and the funding cannot be applied for by individual applicants.\n\nThe foundation co-finances the fellowship with up to DKK 2,000,000 in salary funding. In addition to the salary, the foundation supports the fellow’s a",
       "score": 34,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -1320,27 +1356,9 @@
       "source": "search: open dataset access program for research",
       "summary": "# 23andMe Publication DatasetACCESS PROGRAM\nAt 23andMe, we are committed to supporting genetic research by providing access to data featured in ourpublications. We offer full GWAS summary statistics at no cost to researchers at academic and nonprofit institutions through a Data Transfer Agreement as an additional safeguard to protect our participants' privacy and data. [...] \n## How to Submit a Re",
       "score": 34,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-17",
-      "is_new": true
-    },
-    {
-      "id": "9c257b16a2ae",
-      "title": "How to Choose a Research Data Repository in 2026",
-      "category": "data",
-      "provider": "alfredscholar.com",
-      "amount": null,
-      "deadline": null,
-      "days_left": null,
-      "status": "unknown",
-      "region_restrictions": null,
-      "url": "https://alfredscholar.com/blog/how-to-choose-a-research-data-repository-a-guide-for-2026",
-      "source": "search: research data repository access program ",
-      "summary": "# How to Choose a Research Data Repository: A Guide for 2026\n## Your Paper Is Accepted, But What About Your Data?\nYou’ve navigated peer review, addressed every comment from Reviewer 2, and your manuscript is finally accepted. But now you face another critical step: sharing your data. More and more funders and journals mandate that the underlying data for a publication must be made publicly availab",
-      "score": 34,
-      "date_found": "2026-12-24",
-      "first_seen": "2026-12-22",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bc256fc9449d",
@@ -1356,7 +1374,7 @@
       "source": "search: open dataset access grant researchers 20",
       "summary": "- Assessor Resources\n    - Assessor Roles\n    - How to write a Quality Peer Review\n    - How to become an ARC Assessor\n    - Overview of ARC Funding Process\n    - The Peer Review Process\n  - Funding outcomes\n    - Grant announcement kits\n    - Selection Outcome Reports\n    - Grants Dataset\n    - Applicant Feedback\n  - Aboriginal and Torres Strait Islander Researchers and Research\n  - GrantConnect\n",
       "score": 34,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -1374,7 +1392,7 @@
       "source": "search: summer school scholarship PhD students 2",
       "summary": "The ACES Summer School Scholarship 2026 is a fully funded academic program for PhD students specializing in political economy, development economics, and related fields. Hosted by the Association for Comparative Economic Studies (ACES), this intensive workshop in Kathmandu, Nepal, offers mentorship, research feedback, and global networking from August 12-14, 2026. [...] \n# ACES Summer School Schol",
       "score": 34,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-02",
       "is_new": false
     },
@@ -1390,9 +1408,9 @@
       "region_restrictions": null,
       "url": "https://miccai.org/2026/05/08/accepting-applications-for-miccai-2026-registration-and-travel-grants",
       "source": "search: conference travel grant application rese",
-      "summary": "# Accepting Applications for MICCAI 2026 Registration and Travel Grants\n## MICCAI 2026 Registration and Travel Grants: Now Open for Applications\n### About the MIRASOL Travel Grants\nThe organizers of the MIRASOL Workshop(opens in new tab) are collaborating with the MICCAI Society to supplement conference registration costs, provide travel stipends and offer best paper awards. The MIRASOL Travel Gra",
+      "summary": "# Accepting Applications for MICCAI 2026 Registration and Travel Grants\n## MICCAI 2026 Registration and Travel Grants: Now Open for Applications\n#### Recent News\n\nEach year, researchers and scientists are eligible to receive financial support to attend the annual MICCAI conference. Applications for the Registration and Travel Grants are now being accepted! [...] \n### About the MIRASOL Travel Grant",
       "score": 34,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-18",
       "is_new": true
     },
@@ -1410,7 +1428,7 @@
       "source": "search: postdoc travel grant conference funding ",
       "summary": "The SLDS 2026 conference has received support from the National Science Foundation (NSF) to provide travel expense reimbursement for eligible students and postdoctoral researchers. This support is intended to facilitate participation in the conference and encourage the presentation and exchange of research ideas.\n\nStudents and postdoctoral researchers are eligible to apply. Postdoctoral researcher",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -1428,7 +1446,7 @@
       "source": "search: cloud compute credits research grant pro",
       "summary": "# AWS Cloud Credits for Research Grant\n## Overview\nThe AWS Cloud Credits for Research Grant supports researchers at accredited institutions to develop cloud-hosted applications, conduct proof of concept tests, and provide training on cloud usage. The program offers promotional credits for AWS services, valid for one year or until fully utilized. Eligible applicants include faculty and students, wi",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-11-29",
       "is_new": false
     },
@@ -1446,7 +1464,7 @@
       "source": "search: cloud compute credits research grant pro",
       "summary": "# Google Cloud Research Credits Program for Faculty PhD Students and Nonprofit Researchers Running AI Workloads\n## About This Grant\nGoogle Cloud Research Credits is a small, fast, rolling programme that is best understood as seed compute rather than a research grant. Faculty and postdoctoral researchers receive around USD 5,000 in Google Cloud credits and PhD students around USD 1,000, disbursed a",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -1464,7 +1482,7 @@
       "source": "search: open dataset access program for research",
       "summary": "# Satellogic EarthView Dataset Now Openly Accessible via Registry of Open Data on AWS\nThe Satellogic EarthView dataset includes over 2 million regions across five continents with multiple revisits, reaching in total over 7 million images. By having access to Satellogic EarthView on AWS, researchers AWS pay only for computing services they use without having to purchase extra storage. AWS, through ",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-16",
       "is_new": false
     },
@@ -1482,7 +1500,7 @@
       "source": "search: open dataset access program for research",
       "summary": "The Open Data Program provides the framework, infrastructure, and tools to make NIST data, software, and publications findable, accessible, interoperable, and reusable by businesses, researchers, other stakeholders, and the public. [...] NIST research generates many outputs, including narrative publications, data, code, and software products. SPO coordinates Open Data Program activities across the",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     },
@@ -1500,7 +1518,7 @@
       "source": "search: open dataset access program for research",
       "summary": "# The i3 BigQuery Data Workspace: Shared Infrastructure for Open Science\n## 1 Introduction\n2024). Together, these efforts have lowered barriers to entry for researchers studying how science and technology interact.\n\nThe i3 also supports junior researchers through a Fellows program. Limited to Ph.D students and postdocs, the Fellows program encourages development of open datasets via funding and me",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-20",
       "is_new": true
     },
@@ -1518,7 +1536,7 @@
       "source": "search: open dataset access program for research",
       "summary": "# Assessing impact\nFor years, research has shown that inclusive datasets like Dimensions are essential for understanding the global research landscape, whether the interest is open access measurement or publishing diversity. We are proud to make these data available for the study of science.\n\nThrough the Scientometric Researcher Access to Data (SRAD) program, we offer no-cost access to Altmetric a",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-20",
       "is_new": true
     },
@@ -1536,7 +1554,7 @@
       "source": "search: seed funding early career researcher gra",
       "summary": "# Four early-career researchers receive HER-MIND Seed Funding 2026\nFour early-career researchers have been awarded the HER-MIND Seed Funding 2026. The grant supports pilot projects in women's mental health and was awarded at the HER-MIND Annual Meeting in Uppsala on 18 November. [...] The eight finalists, selected from 28 applications, each presented their project in a five-minute poster blitz fol",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-22",
       "is_new": true
     },
@@ -1554,26 +1572,8 @@
       "source": "search: open dataset access grant researchers 20",
       "summary": "# Special Issue on MICCAI Open Data 2026\nThis year, the initiative took an important additional step: from promoting open data sharing to actively supporting the creation, curation, and release of open datasets. With support from a MICCAI Society Award for the Advancement of Health Equity, the Open Data initiative introduced micro-grants to help researchers overcome some of the practical barriers ",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-20",
-      "is_new": true
-    },
-    {
-      "id": "6c9fcc3cf643",
-      "title": "INFO SESSION: 2026-2027 T-CAIREM Health Data Nexus Dataset Grants",
-      "category": "data",
-      "provider": "youtube.com",
-      "amount": null,
-      "deadline": null,
-      "days_left": null,
-      "status": "unknown",
-      "region_restrictions": null,
-      "url": "https://youtube.com/watch?v=m3oFxKT0iSg",
-      "source": "search: open dataset access grant researchers 20",
-      "summary": "# INFO SESSION: 2026-2027 T-CAIREM Health Data Nexus Dataset Grants\n## Transcript\nUm there are a lot of data environments that are restrictive in access. If you work with data at all in your research you know how difficult it can be to access how siloed it can be um and how challenging it can be for both researchers and educators to get access to highquality real world medical data. And this is th",
-      "score": 30,
-      "date_found": "2026-12-24",
-      "first_seen": "2026-12-24",
       "is_new": true
     },
     {
@@ -1590,7 +1590,7 @@
       "source": "search: open dataset access grant researchers 20",
       "summary": "# PIDs in practice: How 2026 research leverages ORCID’s Public Data File\nOf course, researchers maintain full control over this process with the Visibility settings of their ORCID profile data, choosing which details remain public for algorithms to read and which stay private.\n\n## Get started with the 2026 dataset today\n\nThe true power of open data lies in the collective effort behind it. Every va",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-20",
       "is_new": true
     },
@@ -1608,7 +1608,7 @@
       "source": "search: open dataset access grant researchers 20",
       "summary": "# ADR UK Academic Lead 2026 to 2031: Better Economic Data (HMRC/DWP) (Grant)\n## Objectives\n### Context\nADR UK flagship datasets are made available to Digital Economy Act (DEA)-accredited researchers via the Office for National Statistics (ONS) Secure Research Service (SRS) and other ADR UK Trusted Research Environments (TREs), underpinned by the five Safes Framework. [...] \n### Increasing availabl",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-19",
       "is_new": true
     },
@@ -1626,7 +1626,7 @@
       "source": "search: early career researcher award nomination",
       "summary": "# Cor Baayen Early Career Researcher Award\n## 2026 Eligibility\n- Nominees must have carried out their work in one of the ERCIM countries: Austria, Cyprus, France, Germany, Greece, Hungary, Italy, Luxembourg, Norway, Poland, Portugal, Spain, Sweden, and The Netherlands.\n- Nominees must have been awarded their PhD (or equivalent) after 30 April 2023.\n- The nominee must have performed their research ",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-24",
       "is_new": true
     },
@@ -1644,9 +1644,9 @@
       "source": "search: early career researcher award nomination",
       "summary": "# Early Career Research Award Instructions – 2026\n- A letter of nomination (self-nominations are encouraged) supporting eligibility for this award. The letter should be no more than 750 words. Citations can be included, and a Reference sheet should be attached (does not count against length limit)\n- A current CV\n- Up to two letters of support\nPlease e-mail your application to Dr. Jennifer Vonk (aw",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-17",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0697a9a38bea",
@@ -1662,7 +1662,7 @@
       "source": "search: early career researcher award nomination",
       "summary": "2026 Early Career Researcher Award - Nomination Form\n\nThis award is designed to honor the contributions of early career researchers (i.e., active in the  \nfield for less than 10 years after receiving their advanced graduate degree). The recipient of this  \naward will have:\n\n1\\. a clearly defined research agenda focused on the inclusion of people with significant  \nsupport needs in the community (e",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-22",
       "is_new": true
     },
@@ -1680,26 +1680,8 @@
       "source": "search: summer school scholarship PhD students 2",
       "summary": "# ADA Early Summer School PhD Scholarships At Stellenbosch University In South Africa 2026/2027\n## ADA Early Summer School PhD Scholarships (EDP) At Stellenbosch University In South Africa\nThe African Doctoral Academy (ADA) at Stellenbosch University (SU) is awarding Summer School call for applications at the start of their Doctoral careers, the opportunity to attend the ADA Summer School in Janua",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
-      "is_new": true
-    },
-    {
-      "id": "61bf227869bc",
-      "title": "TRAVEL GRANT FOR RESEARCHERS",
-      "category": "events",
-      "provider": "icrg.org",
-      "amount": null,
-      "deadline": null,
-      "days_left": null,
-      "status": "unknown",
-      "region_restrictions": null,
-      "url": "https://icrg.org/wp-content/uploads/2026/04/Travel-Grant-2026.pdf",
-      "source": "search: conference travel grant application rese",
-      "summary": "# Deadline: Ongoing in 2026\nSztainert, Director of Research and Education, if you have questions about the eligibility of a conference (tsztainert@icrg.org). Eligible meetings must be scheduled in 2026 or 2027. Review Process The ICRG will evaluate the applications for scientific and technical merit as well as relevance to the field of gambling disorder. [...] \n\n# Application Instructions\nApplicat",
-      "score": 30,
-      "date_found": "2026-12-24",
-      "first_seen": "2026-12-24",
       "is_new": true
     },
     {
@@ -1716,7 +1698,7 @@
       "source": "search: conference travel grant application rese",
       "summary": "# Which Grant Should You Apply For?\n- NSF Student Travel Grant: For undergraduate and graduate students enrolled at US-based institutions.\n- SIGWEB Fair Access Travel Grant: For MSc/PhD students, postdocs, and non-tenured professionals residing in eligible developing countries.\n# NSF Student Travel Grant\n\n### Applications Closed\n\nAll NSF Student Travel Grant funds for the 2026 cycle have been awar",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-21",
       "is_new": true
     },
@@ -1734,7 +1716,7 @@
       "source": "search: conference travel grant application rese",
       "summary": "# Travel Grant\n## Revised Guidelines for Travel Grant Applications 2026\nTravel grants may only be awarded for conferences, symposia, workshops, or similar events where the applicant will participate actively by presenting a poster or giving an oral presentation. Only the individual who presents the contribution may receive a travel grant. Travel grants may be awarded only to early‑career researche",
       "score": 30,
-      "date_found": "2026-12-24",
+      "date_found": "2026-12-25",
       "first_seen": "2026-12-23",
       "is_new": true
     }
